@@ -1,0 +1,1 @@
+/home/mapuruktus/Documents/Obsidian Vault/Projects/DIY PSU.md
