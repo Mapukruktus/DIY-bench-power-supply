@@ -72,16 +72,18 @@
 ## Pictures
 
 # From cad
-![[cad.png]]
+![](./pictures/cad.png)
 
 # To real
+![](./pictures/front.jpg)
 
-![[front.jpg]]
+![](./pictures/back.jpg)
+
+![](./pictures/isometric.jpg)
 
 
-![[back.jpg]]
 
 
-![[isometric.jpg|697]]
+
 
 
